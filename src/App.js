@@ -2,7 +2,7 @@ import IsaMathLabMultiPage from "./isamathlabmultipage";
 
 
 function App() {
-  return <IsaMathLabMultiPage />;
+  return <div>Hello World</div>;
 }
 
 
